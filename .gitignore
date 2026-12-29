@@ -1,0 +1,8 @@
+# Personal details: this one file and everything made from it never go into Git.
+/angaben*.txt
+!/angaben.vorlage.txt
+/fertig/
+/entwurf/
+/beispiel/
+/oeffentlich/
+__pycache__/

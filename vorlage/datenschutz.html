@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:,">
+<title>Datenschutz – GOALOSSEUM</title>
+<style>{{>stil.css}}</style>
+</head>
+<body>
+{{>band}}
+<header>
+<p class="name">GOALOSSEUM</p>
+<nav><a href="../impressum/index.html">Impressum</a><span>Datenschutz</span><a href="#english" lang="en">English</a></nav>
+</header>
+<main>
+<h1>Datenschutzerklärung für GOALOSSEUM</h1>
+<p class="stand">Stand: {{STAND}}</p>
+
+<h2>1. Verantwortlich</h2>
+<p>Verantwortlich für die App und die Online-Server ist:</p>
+<address>{{ANBIETER_NAME}}<br>
+{{?ANBIETER_CO}}c/o {{ANBIETER_CO}}<br>
+{{/ANBIETER_CO}}{{ANBIETER_STRASSE}}<br>
+{{ANBIETER_ORT}}<br>
+{{ANBIETER_LAND}}<br>
+E-Mail: {{KONTAKT_EMAIL}}</address>
+{{?STORE_KONTO_NAME}}<p>Im Google Play Store wird die App über das Entwicklerkonto von {{STORE_KONTO_NAME}} veröffentlicht.</p>
+{{/STORE_KONTO_NAME}}
+<h2>2. Kurz gesagt</h2>
+<p>GOALOSSEUM braucht kein Konto. Es gibt keine Werbung, keine Käufe und keine Analyse deines Verhaltens. Spielst du gegen den Computer, bleiben deine Spieldaten auf deinem Gerät. Spielst du online, verarbeitet unser Server die Daten, die für das gemeinsame Spiel nötig sind.</p>
+<p>Schon auf der Startseite fragt die App bei unserem Server nach, wie viele Räume offen sind. Dabei wird deine IP-Adresse übertragen.</p>
+
+<h2>3. Daten auf deinem Gerät</h2>
+<p>Die App speichert auf deinem Gerät:</p>
+<ul>
+<li>deine Einstellungen,</li>
+<li>deinen Spielernamen,</li>
+<li>eine zufällig erzeugte Spieler-Kennung,</li>
+<li>die Angaben, mit denen du in ein unterbrochenes Match zurückkehren kannst, dazu deinen letzten Zug,</li>
+<li>zufällige Kennungen und einen Startzähler, die die Spiel-Engine Unity anlegt. Sie bleiben auf deinem Gerät.</li>
+</ul>
+<p>Zurückkehren kannst du nur, solange dein Raum auf dem Server noch besteht. Spätestens nach zwei Stunden benutzt die App diese Angaben nicht mehr. Du löschst alle diese Daten, indem du in Android die App-Daten löschst oder die App entfernst.</p>
+<p>Die Speicherung ist nötig, damit die App die von dir gewünschten Funktionen bereitstellen kann (§&nbsp;25 Abs.&nbsp;2 TDDDG).</p>
+
+<h2>4. Online-Spiel</h2>
+<p>Solange die Startseite oder die Liste der offenen Räume sichtbar ist, fragt die App unseren Server regelmäßig nach offenen Räumen. Dabei sieht der Server deine IP-Adresse. Wir halten sie dafür etwa eine Minute im Arbeitsspeicher, um zu viele Anfragen zu bremsen. Ein Protokoll dieser Anfragen führen wir nicht. Nur bei einer Störung kann deine IP-Adresse in einer Fehlermeldung stehen, dann gilt Abschnitt&nbsp;5.</p>
+<p>Wenn du online spielst, baut die App eine verschlüsselte Verbindung zu unserem Spielserver auf. Dabei verarbeiten wir:</p>
+<ul>
+<li>deine IP-Adresse und den Zeitpunkt der Verbindung,</li>
+<li>deine zufällige Spieler-Kennung, deinen Spielernamen und einen zufälligen Schlüssel für die Rückkehr in den Raum,</li>
+<li>den Raumcode, die Spielart, deine Spielzüge, den Spielstand und ob du verbunden und bereit bist.</li>
+</ul>
+<p>Deinen Spielernamen sehen deine Mitspieler. Erstellst du einen offenen Raum, erscheint er auch in der Liste der offenen Räume. Der Name stammt aus einer festen Liste, du kannst keinen eigenen Text eingeben.</p>
+<p>Um zu viele Verbindungen zu bremsen, merkt sich der Spielserver deine IP-Adresse außerdem im Arbeitsspeicher, längstens bis zu seinem nächsten Neustart.</p>
+<p>Wir verarbeiten diese Daten, um das von dir gewünschte Online-Spiel bereitzustellen (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;b DSGVO). Ohne sie ist kein Online-Spiel möglich, gegen den Computer kannst du trotzdem spielen.</p>
+
+<h2>5. Server-Protokolle</h2>
+<p>Unser Server schreibt technische Protokolle. Darin stehen die IP-Adresse, der Zeitpunkt, der eingegebene Raumcode, der Spielverlauf (zum Beispiel Runden, Tore, Spielstand und Abbrüche) und technische Meldungen. Wir brauchen sie, um Fehler zu finden und den Server vor Missbrauch zu schützen. Darin liegt unser berechtigtes Interesse (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;f DSGVO).</p>
+<p>{{?PROTOKOLL_TAGE}}Wir löschen die Protokolle automatisch nach höchstens {{PROTOKOLL_TAGE}} Tagen.{{/PROTOKOLL_TAGE}}{{!PROTOKOLL_TAGE}}Wir löschen die Protokolle automatisch, sobald wir sie für diese Zwecke nicht mehr brauchen.{{/PROTOKOLL_TAGE}} Nach einem Angriff können wir die nötigen Protokolle als Beweis bis zu 90 Tage länger aufbewahren.</p>
+<p>Nach dem Ende eines Raums löschen wir Spielernamen, Kennung und Spieldaten aus dem Arbeitsspeicher des Servers. Eine Datenbank oder ein Archiv deiner Spiele gibt es nicht.</p>
+
+<h2>6. Wo die Daten liegen und wer sie erhält</h2>
+<p>Der Spielserver steht bei der netcup GmbH in {{SERVER_STANDORT}}. netcup verarbeitet die Daten in unserem Auftrag. Wir verkaufen keine Daten und geben sie nicht für Werbung weiter. Deine Mitspieler sehen deinen Spielernamen und dein Spiel, aber nicht deine IP-Adresse.</p>
+
+<h2>7. Google Play</h2>
+<p>Du lädst die App über Google Play. Dabei verarbeitet Google Daten in eigener Verantwortung, zum Beispiel Angaben zu deinem Gerät und zur Installation. Es gilt die <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a>.</p>
+<p>In der Play Console sind zusammengefasste Angaben zu Installationen und Abstürzen für uns{{?STORE_KONTO_NAME}} und für den Inhaber des Entwicklerkontos{{/STORE_KONTO_NAME}} sichtbar.</p>
+
+<h2>8. Kontakt per E-Mail</h2>
+<p>Schreibst du uns eine E-Mail, verarbeiten wir deine E-Mail-Adresse, den Inhalt deiner Nachricht und alles, was du uns darin freiwillig mitteilst. Wir nutzen das nur, um deine Anfrage zu bearbeiten. Darin liegt unser berechtigtes Interesse (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;f DSGVO). Geht es um einen Vertrag, ist Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;b DSGVO die Grundlage.</p>
+<p>Für E-Mails nutzen wir {{MAIL_ANBIETER}}. Dieser Anbieter verarbeitet dabei die Daten, die für die Zustellung nötig sind.</p>
+<p>Wir löschen deine Anfrage, sobald sie erledigt ist und keine gesetzliche Pflicht zur Aufbewahrung besteht.</p>
+
+<h2>9. Aufruf dieser Seiten</h2>
+{{=INTERNETSEITE:github}}<p>Startseite, Impressum und Datenschutzerklärung liegen bei GitHub Pages, einem Dienst von GitHub (GitHub, Inc., USA, und GitHub B.V., Niederlande). Rufst du die Seiten auf, speichert GitHub deine IP-Adresse, auch wenn du dort kein Konto hast. GitHub nennt dafür Sicherheitsgründe, aber keine feste Dauer.</p>
+<p>Dabei können Daten in die USA gelangen. GitHub nimmt nach eigenen Angaben am Datenschutzrahmen zwischen der EU und den USA teil (EU-U.S. Data Privacy Framework). Mehr dazu steht in der <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a> (Englisch).</p>
+{{/INTERNETSEITE:github}}{{=INTERNETSEITE:netcup}}<p>Startseite, Impressum und Datenschutzerklärung liegen auf Webspace der netcup GmbH (Deutschland). netcup betreibt ihn in unserem Auftrag. Rufst du die Seiten auf, verarbeitet der Webserver technische Angaben, insbesondere deine IP-Adresse, den Zeitpunkt und Angaben zu deinem Browser. Er kann sie in Protokollen speichern.</p>
+{{/INTERNETSEITE:netcup}}<p>Das ist nötig, um die Seiten auszuliefern und zu schützen. Darin liegt unser berechtigtes Interesse (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;f DSGVO).</p>
+<p>Die Seiten setzen keine Cookies. Sie enthalten keine Werbung, keine Besucherzähler, keine Skripte und keine Inhalte von anderen Seiten.</p>
+
+<h2>10. Deine Rechte</h2>
+<p>Nach der Datenschutz-Grundverordnung hast du unter den gesetzlichen Voraussetzungen das Recht auf:</p>
+<ul>
+<li>Auskunft über die verarbeiteten Daten,</li>
+<li>Berichtigung unrichtiger Daten,</li>
+<li>Löschung,</li>
+<li>Einschränkung der Verarbeitung,</li>
+<li>Datenübertragbarkeit.</li>
+</ul>
+<p><strong>Widerspruch:</strong> Verarbeiten wir Daten wegen eines berechtigten Interesses, kannst du dem aus Gründen widersprechen, die sich aus deiner besonderen Situation ergeben (Art.&nbsp;21 DSGVO).</p>
+<p>Schreib dafür an {{KONTAKT_EMAIL}}. Weil es keine Konten gibt, können wir Daten auf dem Server meist keiner Person zuordnen.</p>
+<p>Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren.</p>
+
+<h2>11. Alter</h2>
+<p>GOALOSSEUM richtet sich an Personen ab {{MINDESTALTER}} Jahren.</p>
+
+<h2>12. Änderungen</h2>
+<p>Ändert sich die App, passen wir diese Erklärung an. Es gilt die Fassung auf dieser Seite.</p>
+
+<section lang="en" id="english">
+<h1>Privacy policy for GOALOSSEUM</h1>
+<p class="stand">Last updated: {{STAND|en}}</p>
+<p>This is a translation. The German text applies.</p>
+
+<h2>1. Controller</h2>
+<p>Responsible for the app and the online servers:</p>
+<address>{{ANBIETER_NAME}}<br>
+{{?ANBIETER_CO}}c/o {{ANBIETER_CO}}<br>
+{{/ANBIETER_CO}}{{ANBIETER_STRASSE}}<br>
+{{ANBIETER_ORT}}<br>
+{{ANBIETER_LAND|en}}<br>
+Email: {{KONTAKT_EMAIL}}</address>
+{{?STORE_KONTO_NAME}}<p>On Google Play, the app is published through the developer account of {{STORE_KONTO_NAME}}.</p>
+{{/STORE_KONTO_NAME}}
+<h2>2. In short</h2>
+<p>GOALOSSEUM needs no account. There are no ads, no purchases and no analysis of your behaviour. When you play against the computer, your game data stays on your device. When you play online, our server processes the data needed for the game you share.</p>
+<p>Already on the start screen, the app asks our server how many rooms are open. This transmits your IP address.</p>
+
+<h2>3. Data on your device</h2>
+<p>The app stores on your device:</p>
+<ul>
+<li>your settings,</li>
+<li>your player name,</li>
+<li>a randomly generated player ID,</li>
+<li>the details that let you return to an interrupted match, and your last move,</li>
+<li>random IDs and a start counter created by the Unity game engine. They stay on your device.</li>
+</ul>
+<p>You can return only while your room still exists on the server. After two hours at the latest, the app no longer uses these details. You delete all this data by clearing the app data in Android or by uninstalling the app.</p>
+<p>This storage is necessary to provide the functions you ask for (section&nbsp;25(2) of the German TDDDG).</p>
+
+<h2>4. Online play</h2>
+<p>While the start screen or the list of open rooms is visible, the app regularly asks our server for open rooms. The server sees your IP address. We keep it in memory for about one minute to slow down excessive requests. We keep no log of these requests. Only if there is a fault can your IP address appear in an error message; section&nbsp;5 then applies.</p>
+<p>When you play online, the app opens an encrypted connection to our game server. We then process:</p>
+<ul>
+<li>your IP address and the time of the connection,</li>
+<li>your random player ID, your player name and a random key for returning to the room,</li>
+<li>the room code, the game mode, your moves, the score and whether you are connected and ready.</li>
+</ul>
+<p>The other players see your player name. If you create an open room, the name also appears in the list of open rooms. It comes from a fixed list; you cannot enter text of your own.</p>
+<p>To slow down excessive connections, the game server also keeps your IP address in memory, at the longest until its next restart.</p>
+<p>We process this data to provide the online game you ask for (Art.&nbsp;6(1)(b) GDPR). Online play is not possible without it; you can still play against the computer.</p>
+
+<h2>5. Server logs</h2>
+<p>Our server writes technical logs. They contain the IP address, the time, the room code entered, the course of the game (for example rounds, goals, score and disconnections) and technical messages. We need them to find errors and to protect the server from abuse. This is our legitimate interest (Art.&nbsp;6(1)(f) GDPR).</p>
+<p>{{?PROTOKOLL_TAGE}}We delete the logs automatically after {{PROTOKOLL_TAGE}} days at most.{{/PROTOKOLL_TAGE}}{{!PROTOKOLL_TAGE}}We delete the logs automatically as soon as we no longer need them for these purposes.{{/PROTOKOLL_TAGE}} After an attack we may keep the logs we need as evidence for up to 90 days longer.</p>
+<p>When a room ends, we delete player names, IDs and game data from the server's memory. There is no database or archive of your games.</p>
+
+<h2>6. Where the data is and who receives it</h2>
+<p>The game server is hosted by netcup GmbH in {{SERVER_STANDORT|en}}. netcup processes the data on our behalf. We do not sell data and do not pass it on for advertising. The other players see your player name and your game, but not your IP address.</p>
+
+<h2>7. Google Play</h2>
+<p>You download the app from Google Play. Google processes data under its own responsibility, for example details about your device and the installation. <a href="https://policies.google.com/privacy?hl=en">Google's privacy policy</a> applies.</p>
+<p>The Play Console shows us{{?STORE_KONTO_NAME}} and the owner of the developer account{{/STORE_KONTO_NAME}} summarised figures on installations and crashes.</p>
+
+<h2>8. Contact by email</h2>
+<p>If you send us an email, we process your email address, the content of your message and anything you choose to tell us in it. We use this only to handle your request. This is our legitimate interest (Art.&nbsp;6(1)(f) GDPR). If it concerns a contract, Art.&nbsp;6(1)(b) GDPR is the basis.</p>
+<p>For email we use {{MAIL_ANBIETER}}. This provider processes the data needed for delivery.</p>
+<p>We delete your request once it is settled and no law requires us to keep it.</p>
+
+<h2>9. Visiting these pages</h2>
+{{=INTERNETSEITE:github}}<p>The start page, the legal notice and this privacy policy are hosted on GitHub Pages, a service of GitHub (GitHub, Inc., USA, and GitHub B.V., Netherlands). When you open the pages, GitHub stores your IP address, even if you have no account there. GitHub gives security as the reason, but no fixed period.</p>
+<p>Data may reach the USA in the process. GitHub states that it takes part in the EU-U.S. Data Privacy Framework. For more, see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+{{/INTERNETSEITE:github}}{{=INTERNETSEITE:netcup}}<p>The start page, the legal notice and this privacy policy are hosted on web space of netcup GmbH (Germany), which operates it on our behalf. When you open the pages, the web server processes technical details, in particular your IP address, the time and details about your browser. It may store them in logs.</p>
+{{/INTERNETSEITE:netcup}}<p>This is necessary to deliver and protect the pages. This is our legitimate interest (Art.&nbsp;6(1)(f) GDPR).</p>
+<p>The pages set no cookies. They contain no ads, no visitor counters, no scripts and no content from other sites.</p>
+
+<h2>10. Your rights</h2>
+<p>Under the General Data Protection Regulation, and where its conditions are met, you have the right to:</p>
+<ul>
+<li>access to the data processed,</li>
+<li>rectification of incorrect data,</li>
+<li>erasure,</li>
+<li>restriction of processing,</li>
+<li>data portability.</li>
+</ul>
+<p><strong>Right to object:</strong> where we process data on the basis of a legitimate interest, you can object on grounds relating to your particular situation (Art.&nbsp;21 GDPR).</p>
+<p>To do so, write to {{KONTAKT_EMAIL}}. As there are no accounts, we usually cannot link data on the server to a person.</p>
+<p>You can also lodge a complaint with a data protection supervisory authority.</p>
+
+<h2>11. Age</h2>
+<p>GOALOSSEUM is intended for people aged {{MINDESTALTER}} and over.</p>
+
+<h2>12. Changes</h2>
+<p>If the app changes, we update this policy. The version on this page applies.</p>
+</section>
+</main>
+<footer><a href="../impressum/index.html">Impressum / Legal notice</a></footer>
+</body>
+</html>

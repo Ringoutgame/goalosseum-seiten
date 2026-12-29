@@ -1,0 +1,55 @@
+# Builds the start page and the two legal pages out of the templates and ONE repository secret, and publishes them. Started by hand only.
+#
+# The secret ANGABEN is the whole content of angaben.txt. It never becomes part of a commit. GitHub masks it in the log only as a whole and
+# line by line, not a single value: seiten.py therefore prints field names, never a value. While anything is open it stops, nothing is
+# published and the older pages stay. The job that sees the secret may not publish; the job that publishes does not see the secret.
+#
+# Every action is pinned to a commit, its release stands behind it (looked up 2026-12-29; upload-pages-artifact pins its own inner action).
+name: Rechtsseiten veröffentlichen
+on: workflow_dispatch
+permissions: {}
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  bauen:
+    name: Seiten bauen
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - name: Vorlagen holen
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Seiten bauen
+        shell: bash
+        env:
+          ANGABEN: ${{ secrets.ANGABEN }}
+        run: |
+          trap 'rm -f angaben.txt' EXIT
+          printf '%s\n' "$ANGABEN" > angaben.txt
+          python3 -I -B seiten.py
+      - name: Fertige Seiten übergeben
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: fertig
+          retention-days: 1
+
+  veroeffentlichen:
+    name: Seiten veröffentlichen
+    needs: bauen
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.ablage.outputs.page_url }}
+    steps:
+      - name: Veröffentlichen
+        id: ablage
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

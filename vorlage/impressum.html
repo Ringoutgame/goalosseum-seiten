@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:,">
+<title>Impressum – GOALOSSEUM</title>
+<style>{{>stil.css}}</style>
+</head>
+<body>
+{{>band}}
+<header>
+<p class="name">GOALOSSEUM</p>
+<nav><span>Impressum</span><a href="../datenschutz/index.html">Datenschutz</a><a href="#english" lang="en">English</a></nav>
+</header>
+<main>
+<h1>Impressum</h1>
+<p>Angaben gemäß §&nbsp;5 DDG</p>
+
+<h2>Anbieter, Entwickler und Betreiber</h2>
+<address>{{ANBIETER_NAME}}<br>
+{{?ANBIETER_CO}}c/o {{ANBIETER_CO}}<br>
+{{/ANBIETER_CO}}{{ANBIETER_STRASSE}}<br>
+{{ANBIETER_ORT}}<br>
+{{ANBIETER_LAND}}</address>
+
+<h2>Kontakt</h2>
+<p>E-Mail: {{KONTAKT_EMAIL}}{{?TELEFON}}<br>
+Telefon: {{TELEFON}}{{/TELEFON}}</p>
+{{?UST_ID}}
+<h2>Umsatzsteuer-Identifikationsnummer</h2>
+<p>{{UST_ID}}</p>
+{{/UST_ID}}{{?REGISTER}}
+<h2>Register</h2>
+<p>{{REGISTER}}</p>
+{{/REGISTER}}{{?STORE_KONTO_NAME}}
+<h2>Veröffentlichung im Google Play Store</h2>
+<p>GOALOSSEUM wird im Google Play Store über das Entwicklerkonto von {{STORE_KONTO_NAME}} veröffentlicht.</p>
+{{/STORE_KONTO_NAME}}
+<section lang="en" id="english">
+<h1>Legal notice</h1>
+<p>Information according to section&nbsp;5 of the German Digital Services Act (DDG)</p>
+
+<h2>Provider, developer and operator</h2>
+<address>{{ANBIETER_NAME}}<br>
+{{?ANBIETER_CO}}c/o {{ANBIETER_CO}}<br>
+{{/ANBIETER_CO}}{{ANBIETER_STRASSE}}<br>
+{{ANBIETER_ORT}}<br>
+{{ANBIETER_LAND|en}}</address>
+
+<h2>Contact</h2>
+<p>Email: {{KONTAKT_EMAIL}}{{?TELEFON}}<br>
+Phone: {{TELEFON}}{{/TELEFON}}</p>
+{{?UST_ID}}
+<h2>VAT identification number</h2>
+<p>{{UST_ID}}</p>
+{{/UST_ID}}{{?REGISTER}}
+<h2>Register</h2>
+<p>{{REGISTER}}</p>
+{{/REGISTER}}{{?STORE_KONTO_NAME}}
+<h2>Publication on Google Play</h2>
+<p>GOALOSSEUM is published on Google Play through the developer account of {{STORE_KONTO_NAME}}.</p>
+{{/STORE_KONTO_NAME}}</section>
+</main>
+<footer><a href="../datenschutz/index.html">Datenschutz / Privacy policy</a></footer>
+</body>
+</html>
